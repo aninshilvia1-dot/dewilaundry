@@ -1,0 +1,32 @@
+﻿kind,receipt_no,branch_id,branch_name,customer_name,category,service_name,quantity,unit_price,total,paid,paid_cash,paid_qris,last_payment_method,hpp,amount,service_date,process_status,pickup_status,payment_status,note,created_by
+expense,,cabang SPI,Dewi Laundry - SPI,,LPG 3 kg (30 LPG X 21.000),,0,0,0,0,0,0,,0,630000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 3.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Parfum,,0,0,0,0,0,0,,0,264000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 4.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Sabun,,0,0,0,0,0,0,,0,138000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 5.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Token,,0,0,0,0,0,0,,0,102000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 6.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,PDAM,,0,0,0,0,0,0,,0,65000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 7.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Plastik Packing,,0,0,0,0,0,0,,0,145000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 8.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Kresek Mulyorejo dan SPI,,0,0,0,0,0,0,,0,210000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 9.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Wenter,,0,0,0,0,0,0,,0,72000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 10.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Jumat Berkah,,0,0,0,0,0,0,,0,165000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 11.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Kursi GG 3 dan Sapu SPI,,0,0,0,0,0,0,,0,78000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 12.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Sampah,,0,0,0,0,0,0,,0,11000.0,2026-08-31,,,,Impor awal SPI dari Pengeluaran Agustus baris 13.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,LPG 3 kg (30 LPG X 21.000),,0,0,0,0,0,0,,0,630000.0,2026-09-30,,,,Impor awal SPI dari Pengeluaran September baris 3.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Sabun,,0,0,0,0,0,0,,0,150000.0,2026-09-30,,,,Impor awal SPI dari Pengeluaran September baris 4.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Kresek dan Plastik Roll,,0,0,0,0,0,0,,0,230000.0,2026-09-30,,,,Impor awal SPI dari Pengeluaran September baris 5.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Token dan PDAM,,0,0,0,0,0,0,,0,230000.0,2026-09-30,,,,Impor awal SPI dari Pengeluaran September baris 6.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Jumat Berkah dan Wenter,,0,0,0,0,0,0,,0,114000.0,2026-09-30,,,,Impor awal SPI dari Pengeluaran September baris 7.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Takziah dan Isolasi,,0,0,0,0,0,0,,0,255000.0,2026-09-30,,,,Impor awal SPI dari Pengeluaran September baris 8.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Bensin Mio dan M. Gabriel,,0,0,0,0,0,0,,0,22000.0,2026-09-30,,,,Impor awal SPI dari Pengeluaran September baris 10.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Sampah dan Otomatis Sanyo,,0,0,0,0,0,0,,0,88000.0,2026-09-30,,,,Impor awal SPI dari Pengeluaran September baris 11.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,LPG 3 kg (37 LPG X 21.000),,0,0,0,0,0,0,,0,777000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 3.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Sabun,,0,0,0,0,0,0,,0,150000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 4.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Kresek dan Plastik Roll,,0,0,0,0,0,0,,0,135000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 5.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Parfum 18 Botol,,0,0,0,0,0,0,,0,396000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 6.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Plastik Packing,,0,0,0,0,0,0,,0,150000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 7.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Listrik,,0,0,0,0,0,0,,0,155000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 8.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,PDAM,,0,0,0,0,0,0,,0,59000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 9.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Wenter,,0,0,0,0,0,0,,0,272000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 10.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Jumat Berkah,,0,0,0,0,0,0,,0,150000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 11.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,Sampah dan Iuran,,0,0,0,0,0,0,,0,31000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 12.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,B. Dewi,,0,0,0,0,0,0,,0,20000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 13.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
+expense,,cabang SPI,Dewi Laundry - SPI,,PP. Karpet,,0,0,0,0,0,0,,0,50000.0,2026-10-31,,,,Impor awal SPI dari Pengeluaran Oktober baris 16.,4a9ac582-504a-4f7e-818a-f1748e76e4b4
